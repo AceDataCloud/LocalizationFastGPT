@@ -22,10 +22,10 @@ const handler = createToolHandler({
 export default defineTool({
   manifest: {
     pluginId: 'acedataLocalization',
-    version: '0.1.0',
+    version: '0.1.1',
     name: { en: 'Ace Data Cloud Localization', 'zh-CN': 'Ace Data Cloud 本地化翻译' },
     description: { en: 'Translate a short JSON locale file while preserving its keys, types and supported placeholders.', 'zh-CN': '翻译短 JSON 本地化内容并保留键、类型和受支持的占位符。' },
-    versionDescription: { en: 'Initial FastGPT release', 'zh-CN': '首个 FastGPT 版本' },
+    versionDescription: { en: 'Update bundled Zod to 4.6.6', 'zh-CN': '升级包内 Zod 至 4.6.6' },
     author: 'Ace Data Cloud',
     repoUrl: 'https://github.com/AceDataCloud/LocalizationFastGPT',
     tutorialUrl: 'https://github.com/AceDataCloud/LocalizationFastGPT#quick-start',
